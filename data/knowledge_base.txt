@@ -1,0 +1,4 @@
+Artificial intelligence (AI) is the simulation of human intelligence by machines.
+AI systems can perform tasks such as reasoning, learning, problem-solving, and language generation.
+Large language models are a type of AI system trained on large text datasets to generate and analyze language.
+Retrieval-augmented generation (RAG) improves answers by supplying relevant external context before generation.
